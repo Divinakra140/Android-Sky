@@ -1,6 +1,9 @@
 # Android-Sky
 
-- Android Sky is a modified fork of Wicked Game's Recent 4GB Android Port of the IOS game. It allows users to import PC save files (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that were in the port that I went ahead and fixed myself, such as visual artifacting during dogfighting/pulse driving and the green border around the screen that comes on sometimes.
+- Android Sky is a patcher for Wicked's 4GB Android Port of the IOS game. You run the patcher once on your own apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of Android Sky will look red to be able to tell them apart, it will have a different app that can live alongside the old wicked port, with a different Android > Data Folder.
+
+**Description:**
+- Android Sky allows users to import PC save files (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that were in the port that I went ahead and fixed myself, such as visual artifacts during dogfighting/pulse driving and the green border around the screen that comes on sometimes due to the android overlay.
   
 **Use Case** 
 
