@@ -8,7 +8,11 @@
 
 **Development**
 
-- The Green border is actually the app's own Android window. The game's picture is a separate layer underneath that window. Fixing the green border is just telling the app that the green window cannot draw over the game, it was a simple java code fix. The other two visual artifacts were fixed by turning off the two problematic shaders that caused them: 7b75854b49a60b04	(Black static overlay thing during dogfights) and 3eb4b226c361357e	(white vertical lines during pulse driving (L1 + R1 Boost in space ). The 7b75854b49a60b04 turned out to also turn off the enemy health bar so I went back and enabled the health bars again by
+- The Green border is actually the app's own Android window. The game's picture is a separate layer underneath that window. Fixing the green border is just telling the app that the green window cannot draw over the game, it was a simple java code fix.
+-   The other two visual artifacts were fixed by turning off the two problematic shaders that caused them:
+-   7b75854b49a60b04	(Black static overlay thing during dogfights)
+-   3eb4b226c361357e	(white vertical lines during pulse driving (L1 + R1 Boost in space ).
+-   The 7b75854b49a60b04 turned out to also turn off the enemy health bar so I went back and enabled the health bars again by only blocking draws wider than ____ within the 7b75854b49a60b04 shader, since the artifact is the widest draw that occurs in that shader.
    
 # Save Files
 
