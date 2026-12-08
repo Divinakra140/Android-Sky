@@ -14,6 +14,6 @@ Both Apps have a different red app icon, to be able to tell the difference. If y
 The only difference between the original app and Android_Sky is that it saves externally, in the Android > Data Folder, the only differences between the Android_Sky_Hotfix and the original is the external saving + two shaders turned off that were problematic in the original. 
 
 **PC Save Comaptibility**
-
+Android Sky is locked at version 7.10.4 which is equivalent to PC version 7.10 Forsaken released on October 28th 2026. So saves from that update should be compatible as a drag and drop scenario but it is still being tested.
 
 
