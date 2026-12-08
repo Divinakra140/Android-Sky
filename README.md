@@ -4,7 +4,7 @@
 
 **Description:**
 
-- Android Sky allows users to import PC save files (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that I went ahead and fixed myself, such as visual artifacts during dogfighting/pulse driving and the green border around the screen that comes on sometimes due to the android overlay.
+- Android Sky allows users to import PC save files to the Android App (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that I went ahead and fixed myself, such as visual artifacts during dogfighting/pulse driving and the green border around the screen that comes on sometimes due to the android overlay.
   
 **Use Case** 
 
