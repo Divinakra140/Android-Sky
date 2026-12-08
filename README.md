@@ -6,7 +6,7 @@
 
 - This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. The hotfix version of the app is also useful for anyone who is tired of the visual artifacting when pulse driving in outer space (vertical white lines) or in dogfights with other fighters (black static overlay). Android_Sky_Hotfix turns off the two shaders responsible for both artifacting. I am not sure if this was happening on any other device other than mine (Retroid Pocket Flip 2 SD865).
 
-**Development**
+**Bug Fixes in Detail**
 
 - The Green border is actually the app's own Android window. The game's picture is a separate layer underneath that window. Fixing the green border is just telling the app that the green window cannot draw over the game, it was a simple java code fix.
 -   The other two visual artifacts were fixed by turning off the two problematic shaders that caused them:
