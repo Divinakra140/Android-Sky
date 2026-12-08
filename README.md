@@ -30,4 +30,4 @@
 
 - Each save slot uses two numbered files. Slot 1 is save.hg (auto-save) plus save2.hg (manual save). Slot 2 is save3.hg + save4.hg, slot 3 is save5.hg + save6.hg, and so on. Each has a matching mf_ file.
 
-- So look at your current Android Sky Save Files and rename your intended PC save files accordingly, so nothing is overwritten, then drag them in side by side with the old save files. 
+- So look at your current Android Sky save files and rename your intended save files accordingly one number higher than the prexisting ones) so nothing is overwritten, then drag them in side by side with the old save files. 
