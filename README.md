@@ -20,7 +20,7 @@
 
 **PC Save Comaptibility**
 
-- Android Sky is locked at version 7.10.4 which is equivalent to PC version 7.10 Forsaken released on October 28th 2026. So saves from that update or any older update are compatible as a drag and drop scenario, so the 
+- Android Sky is locked at version 7.10.4 which is equivalent to PC version 7.10 Forsaken released on October 28th 2026. So saves from that update or any older update are compatible as a drag and drop scenario. Saves on newer updates of the PC game such as 7.16 will not work with Android Sky.
 
 **Save File Location**
 
@@ -30,4 +30,4 @@
 
 - Each save slot uses two numbered files. Slot 1 is save.hg (auto-save) plus save2.hg (manual save). Slot 2 is save3.hg + save4.hg, slot 3 is save5.hg + save6.hg, and so on. Each has a matching mf_ file.
 
-- So look at your current Android Sky Saves and rename your intended PC save files accordingly, so nothing is overwritten.
+- So look at your current Android Sky Save Files and rename your intended PC save files accordingly, so nothing is overwritten, then drag them in side by side with the old save files. 
