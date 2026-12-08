@@ -3,11 +3,12 @@
 - Android Sky is a patcher for Wicked's 4GB Android Port of the IOS game. You run the patcher once on your own apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of Android Sky will look red to be able to tell them apart, it will have a different app that can live alongside the old wicked port, with a different Android > Data Folder.
 
 **Description:**
+
 - Android Sky allows users to import PC save files (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that were in the port that I went ahead and fixed myself, such as visual artifacts during dogfighting/pulse driving and the green border around the screen that comes on sometimes due to the android overlay.
   
 **Use Case** 
 
-- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console, (I have no way of testing that).
+- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console (I have no way of testing that, but they all seem to be the same save file stucture).
 
 **Bug Fixes in Detail**
 
@@ -15,7 +16,9 @@
 -   The other two visual artifacts were fixed by turning off the two problematic shaders that caused them:
 -   7b75854b49a60b04	(Black static overlay thing during dogfights)
 -   3eb4b226c361357e	(white vertical lines during pulse driving (L1 + R1 Boost in space ).
--   The 7b75854b49a60b04 turned out to also turn off the enemy health bar so I went back and enabled the health bars again by only blocking draws wider than ____ within the 7b75854b49a60b04 shader, since the artifact is the widest draw that occurs in that shader.
+-   The 7b75854b49a60b04 turned out to also turn off the enemy health bar and after turning off that shader, all enemy health bars dissapeared, so I went back and enabled the health bars again by selectively removing the black artifacts while keeping the enemy health bars. The game draws each health bar in two passes: a normal pass, then a second pass over the exact same spots. On the SD865 Retroid Pocket Flip 2's graphics chip, that second pass renders wrong and shows up as the black static. Android Sky now lets each health-bar strip be drawn at most twice per frame (the normal pass) and skips the repeat. You get the health bars without the artifact.
+-   Note* These bugs may or may not have been occurring on other devices, I am not sure as I have only tested on the SD865 Retroid Pocket Flip 2, so if your device didn't have these bugs, the patcher will not implement these bug fixes, because it will sense that you are not on an SD865.
+-   Your Device may have different bugs and I am not going to fix them, I am just sharing my own bugfixed and save management patch for the game, I am not the developer of the port or the game.
    
 # Save Files
 
@@ -26,15 +29,16 @@
 **Save File Location**
 
 - Look in the internal storage of your device for Android > Data > android.sky > files > Library > Application Support > ....
+- You can also find the save files in the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Export Saves", that will have all your saves from the game refreshed every time the game starts.
 
 **Save Slots Numbering Problem**
 
 - Each save slot uses two numbered files. Slot 1 is save.hg (auto-save) plus save2.hg (manual save). Slot 2 is save3.hg + save4.hg, slot 3 is save5.hg + save6.hg, and so on. Each has a matching mf_ file.
 
-- These save files are however encoded, (the mf_ file is encoded with a key based on its file number, so renaming it alone may make it unreadable) so it's not as simple as renaming the intended import save to save3.hg and save4.hg to add onto your save.hg and save2.hg as a second save file on the list, the intended import needs to be decoded and re-encoded for its new save slot number, which is why I built in the import save feature in Android Sky.
+- These save files are however encoded, (the mf_ file is encoded with a key based on its file number, so renaming it alone may make it unreadable) so it's not as simple as renaming the intended import save to save3.hg and save4.hg to add onto your save.hg and save2.hg as a second save file on the list, the intended import needs to be decoded and re-encoded for its new save slot number, which is why I built in the import save feature in Android Sky. It does the decoding/re-encoding for you. 
 
 **Built-in Save File Importer**
 
 - This importer works for any compatible saves as outlined in PC Save Compatibility above (7.10 and older).
 
-- 
+- In the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Import Saves" and copy and paste the save files you want to import in there. What you drag in should be an mf_save.hg and a save.hg. The importer will put it in the next available save slot in your app. 
