@@ -24,7 +24,7 @@
 
 **PC Save Comaptibility**
 
-- Android Sky is locked at version 7.10.4 which is equivalent to PC version 7.10 Forsaken released on October 28th 2026. So saves from that update or any older update are compatible as a drag and drop scenario. Saves on newer updates of the PC game such as 7.16 will not work with Android Sky.
+- Android Sky is locked at version 7.10.4 which is equivalent to PC version 7.10 Forsaken released on October 28th 2026. So saves from that update or any older update are compatible by drag and drop into the "Import Saves" folder. Saves on newer updates of the PC game such as 7.16 will not work with Android Sky.
 
 **Save File Location**
 
