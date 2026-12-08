@@ -22,6 +22,6 @@
 
 **Save File Location**
 
-Look in the internal storage of your device for Android > Data > android.sky > files > Library > Application Support > ....
+- Look in the internal storage of your device for Android > Data > android.sky > files > Library > Application Support > ....
 
 
