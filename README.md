@@ -26,8 +26,14 @@
 
 - Look in the internal storage of your device for Android > Data > android.sky > files > Library > Application Support > ....
 
-**Adding Save Files Safely**
+**Save Slots Numbering Problem**
 
 - Each save slot uses two numbered files. Slot 1 is save.hg (auto-save) plus save2.hg (manual save). Slot 2 is save3.hg + save4.hg, slot 3 is save5.hg + save6.hg, and so on. Each has a matching mf_ file.
 
-- So look at your current Android Sky save files and rename your intended save files accordingly one number higher than the prexisting ones) so nothing is overwritten, then drag them in side by side with the old save files. 
+- These save files are however encoded, (the mf_ file is encoded with a key based on its file number, so renaming it alone may make it unreadable) so it's not as simple as renaming the intended import save to save3.hg and save4.hg to add onto your save.hg and save2.hg as a second save file on the list, the intended import needs to be decoded and re-encoded for its new save slot number, which is why I built in the import save feature in Android Sky.
+
+**Built-in Save File Importer**
+
+- This importer works for any compatible saves as outlined in PC Save Compatibility above (7.10 and older).
+
+- 
