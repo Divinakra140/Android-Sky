@@ -1,4 +1,19 @@
 # Android-Sky
 Android Sky with accessible save files (Android_Sky) and two shader fixes added with a different folder name that installs as a second app next to the other (Android_Sky_Hotfix) 
 
-**Use Case** This 
+**Use Case** 
+This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. The hotfix version of the app is also useful for anyone who is tired of the visual artifacting when pulse driving in outer space (vertical white lines) or in dogfights with other fighters (black static overlay). Android_Sky_Hotfix turns off the two shaders responsible for both artifacting. I am not sure if this was happening on any other device other than mine (Retroid Pocket Flip 2 SD865).
+
+**Differences**
+The Android_Sky app that doesn't have the shader fixes, will install in place and replace your original App, it cannot be installed side by side. So if you have save files in the original you want to keep, you will need to root you device, extract the saves and then install Android_Sky and drag them into the newly accessible folder. 
+
+The Android_Sky_Hotfix app can be installed side by side with the original and won't overwrite the app or saves. You can run both on one device without the deleting the other.
+
+Both Apps have a different red app icon, to be able to tell the difference. If you see the icon change, do not be alarmed, that is intended. 
+
+The only difference between the original app and Android_Sky is that it saves externally, in the Android > Data Folder, the only differences between the Android_Sky_Hotfix and the original is the external saving + two shaders turned off that were problematic in the original. 
+
+**PC Save Comaptibility**
+
+
+
