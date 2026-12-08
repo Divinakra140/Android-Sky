@@ -1,21 +1,14 @@
 # Android-Sky
 
-- Android Sky with accessible save files (Android_Sky) and two shader fixes added with a different folder name that installs as a second app next to the other (Android_Sky_Hotfix) 
-
+- Android Sky is a modified fork of Wicked Game's Recent 4GB Android Port of the IOS game. It allows users to import PC save files (so far thats all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that were in the port that I went ahead and fixed myself, such as visual artifacting during dogfighting/pulse driving and the green border around the screen that comes on sometimes. The Green border is actually the app's own Android window. The game's picture is a separate layer underneath that window. Fixing the green border is just telling the app that the green window cannot draw over the game, it was a simple java code fix. The other two visual artifacts were fixed by turning off the two problematic shaders that caused them: 7b75854b49a60b04	(Black static overlay thing during dogfights) and 3eb4b226c361357e	(white vertical lines during pulse driving (L1 + R1 Boost in space ). The 7b75854b49a60b04 turned out to also turn off the enemy health bar so I went back and enabled the health bars again by   
 **Use Case** 
 
 - This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. The hotfix version of the app is also useful for anyone who is tired of the visual artifacting when pulse driving in outer space (vertical white lines) or in dogfights with other fighters (black static overlay). Android_Sky_Hotfix turns off the two shaders responsible for both artifacting. I am not sure if this was happening on any other device other than mine (Retroid Pocket Flip 2 SD865).
 
-**Differences**
+**Development**
 
-- The Android_Sky app that doesn't have the shader fixes, will install in place and replace your original App, it cannot be installed side by side. So if you have save files in the original you want to keep, you will need to root you device, extract the saves and then install Android_Sky and drag them into the newly accessible folder. 
-
-- The Android_Sky_Hotfix app can be installed side by side with the original and won't overwrite the app or saves. You can run both on one device without the deleting the other.
-
-- Both Apps have a different red app icon, to be able to tell the difference. If you see the icon change, do not be alarmed, that is intended. 
-
-- The only difference between the original app and Android_Sky is that it saves externally, in the Android > Data Folder, the only differences between the Android_Sky_Hotfix and the original is the external saving + two shaders turned off that were problematic in the original.
-
+- The Green border is actually the app's own Android window. The game's picture is a separate layer underneath that window. Fixing the green border is just telling the app that the green window cannot draw over the game, it was a simple java code fix. The other two visual artifacts were fixed by turning off the two problematic shaders that caused them: 7b75854b49a60b04	(Black static overlay thing during dogfights) and 3eb4b226c361357e	(white vertical lines during pulse driving (L1 + R1 Boost in space ). The 7b75854b49a60b04 turned out to also turn off the enemy health bar so I went back and enabled the health bars again by
+   
 # Save Files
 
 **PC Save Comaptibility**
