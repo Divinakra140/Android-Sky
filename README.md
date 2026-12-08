@@ -4,7 +4,7 @@
   
 **Use Case** 
 
-- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. The hotfix version of the app is also useful for anyone who is tired of the visual artifacting when pulse driving in outer space (vertical white lines) or in dogfights with other fighters (black static overlay). Android_Sky_Hotfix turns off the two shaders responsible for both artifacting. I am not sure if this was happening on any other device other than mine (Retroid Pocket Flip 2 SD865).
+- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original one stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console, (I have no way of testing that).
 
 **Bug Fixes in Detail**
 
