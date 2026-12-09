@@ -44,4 +44,4 @@
 
 - This importer works for any compatible saves as outlined in PC Save Compatibility above (7.10 and older).
 
-- In the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Import Saves" and copy and paste the save files you want to import in there. What you drag in should be an mf_save.hg and a save.hg. The importer will put it in the next available save slot in your app and number/encode it correctly.
+- In the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Import Saves" and copy and paste the save files you want to import in there. What you drag in should be an mf_save.hg and a save.hg. Android Sky will put it in the next available save slot in your app and number/encode it correctly, so you don't have to worry about slot management or naming/numbering/encoding the save files you import.
