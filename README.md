@@ -9,7 +9,7 @@
 
 - You need the original 4GB Wicked Android .apk somewhere on your android device, and you also need 4.6Gb of free space before you begin the patching process.
   
-- You run the patcher once on your own obtained Wicked .apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of the port it spits out will look red to be able to tell them apart. The red app can live alongside the old wicked port, with a different Android > Data Folder.
+- [Download the patcher](https://github.com/Divinakra140/Android-Sky/releases/download/7.10.4/Android-Sky-Patcher.apk) and run it once on your own obtained Wicked .apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of the port it spits out will look red to be able to tell them apart. The red app can live alongside the old wicked port, with a different Android > Data Folder.
   
 - You can delete your old Wicked apk and game once its done patching, but just know that if you have save data in the old Wicked game, it will be deleted once you uninstall it. Wicked's port's save data is locked away in private app storage, only accessible on a rooted device. Android Sky creates an app who's saves are available for you to manage freely in the Android file browser without root. You can also delete this patcher once you are finished patching. So at the end you will only have the patched red app, thats your game now.
 
