@@ -2,7 +2,7 @@
 
 - Android save file management, import save files, export Save files, save file cross compatibility with PC and a few bugs fixed.
 
-**Description:**
+**Description and Instructions:**
 
 - Android Sky is a patcher for Wicked's 4GB Android Port of the IOS game. You run the patcher once on your own apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of the port it spits out will look red to be able to tell them apart, the red app can live alongside the old wicked port, with a different Android > Data Folder. You can delete your old Wicked port once its done patching, but just know that if you have save data in the old Wicked port, it will be deleted once you uninstall it. Wicked's port's save data is locked away in private app storage, which the new patched app won't be victim to. Android Sky creates an app who's saves are available for you to manage freely in the Android file browser. You can also delete the patcher (sunset looking app that you download here) once you are finished patching.
 
