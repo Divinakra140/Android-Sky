@@ -43,7 +43,7 @@
 - Look in the internal storage of your device for Android > Data > android.sky > files > Library > Application Support > ....
 - You can also find the save files in the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Export Saves", that will have all your saves from the game refreshed every time the game starts.
 
-**Save Slots Numbering Problem**
+**Save Slots Numbering Confusion?**
 
 - Each save slot uses two numbered files. Slot 1 is save.hg (auto-save) plus save2.hg (manual save). Slot 2 is save3.hg + save4.hg, slot 3 is save5.hg + save6.hg, and so on. Each has a matching mf_ file.
 
