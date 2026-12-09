@@ -1,0 +1,70 @@
+# Android Sky patch: vanilla No-Mans-Sky-v7.10.4-wicked.apk -> Android Sky v5
+VERIFY AndroidManifest.xml 7c3f3d88b3735fdb640c8f45ba4d3b2743bfecfbd383500404c2ea1cfac275dc
+VERIFY classes.dex 912a96e5022d5ac0a61148649dd81370509fc69ce9430b30df6567f6f1d4827e
+VERIFY lib/arm64-v8a/libnms.so b4014184600a96a79b4453d1696587969f11c19598b33900d8767d54ec696dc3
+BYTES AndroidManifest.xml 70a 0c 0b
+BYTES AndroidManifest.xml 70c 63 61
+BYTES AndroidManifest.xml 70e 6f 6e
+BYTES AndroidManifest.xml 710 6d 64
+BYTES AndroidManifest.xml 712 2e 72
+BYTES AndroidManifest.xml 714 6e 6f
+BYTES AndroidManifest.xml 716 6d 69
+BYTES AndroidManifest.xml 718 73 64
+BYTES AndroidManifest.xml 71c 70 73
+BYTES AndroidManifest.xml 71e 6f 6b
+BYTES AndroidManifest.xml 720 72 79
+BYTES AndroidManifest.xml 722 74 00
+BYTES AndroidManifest.xml 792 16 15
+BYTES AndroidManifest.xml 794 63 61
+BYTES AndroidManifest.xml 796 6f 6e
+BYTES AndroidManifest.xml 798 6d 64
+BYTES AndroidManifest.xml 79a 2e 72
+BYTES AndroidManifest.xml 79c 6e 6f
+BYTES AndroidManifest.xml 79e 6d 69
+BYTES AndroidManifest.xml 7a0 73 64
+BYTES AndroidManifest.xml 7a4 70 73
+BYTES AndroidManifest.xml 7a6 6f 6b
+BYTES AndroidManifest.xml 7a8 72 79
+BYTES AndroidManifest.xml 7aa 74 2e
+BYTES AndroidManifest.xml 7ac 2e 64
+BYTES AndroidManifest.xml 7ae 64 6f
+BYTES AndroidManifest.xml 7b0 6f 63
+BYTES AndroidManifest.xml 7b2 63 75
+BYTES AndroidManifest.xml 7b4 75 6d
+BYTES AndroidManifest.xml 7b6 6d 65
+BYTES AndroidManifest.xml 7b8 65 6e
+BYTES AndroidManifest.xml 7ba 6e 74
+BYTES AndroidManifest.xml 7bc 74 73
+BYTES AndroidManifest.xml 7be 73 00
+BYTES lib/arm64-v8a/libnms.so 238 04 01
+BYTES lib/arm64-v8a/libnms.so 23c 04 05
+BYTES lib/arm64-v8a/libnms.so 240 700200 008028
+BYTES lib/arm64-v8a/libnms.so 248 700200 00006f
+BYTES lib/arm64-v8a/libnms.so 250 700200 00006f
+BYTES lib/arm64-v8a/libnms.so 258 bc00 0c01
+BYTES lib/arm64-v8a/libnms.so 260 bc00 0c01
+BYTES lib/arm64-v8a/libnms.so 268 0400 0040
+BYTES lib/arm64-v8a/libnms.so 1770d 756c6b616e 6b70726230
+BYTES lib/arm64-v8a/libnms.so 672f7 636f6d2e6e6d73 616e64726f6964
+BYTES lib/arm64-v8a/libnms.so 672ff 706f7274 736b7900
+BYTES lib/arm64-v8a/libnms.so 6848b 636f6d2e6e6d73 616e64726f6964
+BYTES lib/arm64-v8a/libnms.so 68493 706f72742f66696c6573 736b792f66696c657300
+BYTES lib/arm64-v8a/libnms.so 6e732 636f6d2e6e6d73 616e64726f6964
+BYTES lib/arm64-v8a/libnms.so 6e73a 706f72742e64656661756c7473 736b792e64656661756c747300
+BYTES lib/arm64-v8a/libnms.so 75d71 636f6d2e6e6d73 616e64726f6964
+BYTES lib/arm64-v8a/libnms.so 75d79 706f7274 736b7900
+BYTES lib/arm64-v8a/libnms.so 79482 636f6d2e6e6d73 616e64726f6964
+BYTES lib/arm64-v8a/libnms.so 7948a 706f72742f66696c65732f72656e646572646f632e636f6e66 736b792f66696c65732f72656e646572646f632e636f6e6600
+BYTES lib/arm64-v8a/libnms.so 16fd14 f60800f0d6160c91 bb00169429000014
+APPEND lib/arm64-v8a/libnms.so libnms.so.tail
+CODE classes.dex
+EXPECT AndroidManifest.xml ae093fbf42e68fc6c24fbd9611a3c56f4dc2a75d9168dc6056dff08706b4a764
+EXPECT classes.dex 07947aa2b9862e2f888e74b393ae0fbd01771ecc179c0140495e3df548b3cd46
+EXPECT lib/arm64-v8a/libnms.so 65ca51f31f892116854b97b7badda31111aefea070ca26c6e1ac91dbd0621b1b
+REPLACE res/Em.png res/Em.png
+REPLACE res/Lf.png res/Lf.png
+REPLACE res/QZ.png res/QZ.png
+REPLACE res/as.png res/as.png
+REPLACE res/zr.png res/zr.png
+ADD lib/arm64-v8a/libvkprb0.so libvkprb0.so
+DROPSIG

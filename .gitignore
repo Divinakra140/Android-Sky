@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+._*
+
+# build output (the APK goes on the Releases page)
+out/
+android/build/
+
+# old icon, not used
+images/icon-ship.png
