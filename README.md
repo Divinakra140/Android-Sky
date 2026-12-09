@@ -1,6 +1,6 @@
 # Android-Sky
 
-- Android save file management, import save files, export Save files, save file cross compatibility with PC and a few bugs fixed.
+- Android save file management, import save files, export save files, save file cross compatibility with PC and a few bugs fixed.
 
 **Description and Instructions:**
 
