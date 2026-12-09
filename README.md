@@ -4,13 +4,19 @@
 
 **Description and Instructions:**
 
-- Android Sky is a patcher for Wicked's 4GB Android Port of the IOS game. You run the patcher once on your own obtained Wicked apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of the port it spits out will look red to be able to tell them apart, the red app can live alongside the old wicked port, with a different Android > Data Folder. You can delete your old Wicked port once its done patching, but just know that if you have save data in the old Wicked port, it will be deleted once you uninstall it. Wicked's port's save data is locked away in private app storage, which the new patched app won't be victim to. Android Sky creates an app who's saves are available for you to manage freely in the Android file browser. You can also delete the patcher (sunset looking app that you download here) once you are finished patching.
+- Android Sky is a patcher for Wicked's 4GB Android Port of the IOS game. You need the original Wicked Android apk (uninstalled file) somewhere on your android device, and you also need 4.6Gb of free space before you begin the patching process.
+  
+- You run the patcher once on your own obtained Wicked apk and then it spits out a new and improved version of the app, with both bugfixes and save file management all built in. The app icon of the port it spits out will look red to be able to tell them apart. the red app can live alongside the old wicked port, with a different Android > Data Folder.
+  
+- You can delete your old Wicked apk and game once its done patching, but just know that if you have save data in the old Wicked game, it will be deleted once you uninstall it. Wicked's port's save data is locked away in private app storage, which the new patched app won't be victim to. Android Sky creates an app who's saves are available for you to manage freely in the Android file browser. You can also delete this patcher once you are finished patching. So at the end you will only have the patched red app, thats your game now.
 
 - Android Sky allows users to import PC save files to the Android App (so far PC is all that I tested) I also tested save files from my other android device and those work too. Android Sky also has a few bug fixes that I went ahead and fixed myself, such as visual artifacts during dogfighting/pulse driving and the green border around the screen that comes on sometimes due to the android overlay.
   
 **Use Case** 
 
 - This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original Wicked port stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console (I have no way of testing that, but they all seem to be the same save file stucture).
+
+- This app should work on any android device, but I have only tested it on the RP5/Flip 2 SD865.
 
 **Bug Fixes in Detail**
 
