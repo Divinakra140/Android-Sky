@@ -17,7 +17,7 @@
   
 **Use Case** 
 
-- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original Wicked port stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console (I have no way of testing console saves, but they all seem to be the same save file stucture).
+- This app is useful for anyone who wants to be able to access their save files from the Android port of the game, because the original Wicked port stores the saves in the app's private folder which is only accessible on a rooted device. It's also a great app for anyone who does not want the visual artifacting bugs in the wicked port or anyone who wants to be able to import PC saves and potentially other saves from console (I have no way of testing console saves, but they all seem to be the same save file structure).
 
 - This app should work on any android device, but I have only tested it on the RP5/Flip 2 SD865.
 
