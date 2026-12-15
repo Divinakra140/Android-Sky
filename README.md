@@ -60,7 +60,7 @@
 Someone had an error message when running the patcher, so I am copy pasting my response to them here which covers some common errors and how to resolve them on your own as well as the limitations of Android Sky: 
 
 When you get an error while patching, there will always be a line of small text under the "Something went wrong" error line. 
-That line can be very helpful in diagnosing your error, so read and it and see if it falls under any of these categories. If it does not, create an issue on github and I'll get back to you as soon as I can. 
+That line can be very helpful in diagnosing your error, so read it and see if it falls under any of these categories. If it does not, create an issue on github and I'll get back to you as soon as I can. 
 
 1 . "…isn't the No Man's Sky v7.10.4 port APK this patcher was made for (classes.dex / libnms.so differs)" 
 That one means that your file is a different 7.10.4 build: re-uploaded, re-signed, or a "lite" version. This is the most likely cause. 
