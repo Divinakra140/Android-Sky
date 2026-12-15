@@ -54,3 +54,32 @@
 - This importer works for any compatible saves as outlined in PC Save Compatibility above (7.10 and older).
 
 - In the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Import Saves" and copy and paste the save files you want to import in there. What you drag in should be an mf_save.hg and a save.hg. Android Sky will put it in the next available save slot in your app and number/encode it correctly, so you don't have to worry about slot management or naming/numbering/encoding the save files you import.
+
+**Troubleshooting**
+
+Someone had an error message when running the patcher, so I am copy pasting my response to them here which covers some common errors and how to resolve them on your own as well as the limitations of Android Sky: 
+
+When you get an error while patching, there will always be a line of small text under the "Something went wrong" error line. 
+That line can be very helpful in diagnosing your error, so read and it and see if it falls under any of these categories. If it does not, create an issue on github and I'll get back to you as soon as I can. 
+
+1 . "…isn't the No Man's Sky v7.10.4 port APK this patcher was made for (classes.dex / libnms.so differs)" 
+That one means that your file is a different 7.10.4 build: re-uploaded, re-signed, or a "lite" version. This is the most likely cause. 
+The solution to this error would be to get the original build. The one the patcher expects is exactly 4,080,871,480 bytes, any other sized file will be rejected." 
+
+2. "This isn't an APK",  "…zip64…"  or "The APK's file index is damaged"
+That one means that the download cut short, or you picked a .zip, .xapk or .apks bundle instead of the .apk. 
+The solution to this error would be to download the apk again and check the file size.
+
+3. "…is compressed" 
+This one means that someone rebuilt the APK. 
+The solution here would be to use the original file that I built the patcher for. It's always a possibility that Wicked may update their apk and break compatibility with this patcher, and it may still be labelled 7.10.4 since thats the version of the game that they ported, not the version of the port. If that ever happens, I will have to rebuild the patcher with for newer versions, but I can't promise I will do that, since I already have the patched version I want for myself, and i just figured some others might enjoy it too, thats why I made this repo. I am not necessarily making this into a project where I keep up with Wicked's releases, and it would be cool if wicked just incorporated my code into their next release if there is going to be a next release. By the way, when did wicked release said version? If it is more recent than the date of my release, this could be a culprit. I could possibly look into making the patcher more adaptable to future releases but I am not sure how far I would be able to go with that, since things can change on Wicked's release that I have no control over. Feel free to send Wicked my project and ask them to incorporate if not all, some of my code, such as the PC save file migration code, since who wouldn't want that, its open source and free, they have my permission if they want. 
+
+4. "already patched" 
+This one means that you picked an Android Sky APK instead of a unpatched wicked apkl.
+The solution to this error is to pick the original.
+
+5. "EOFException". "IOException" 
+This one means that the file picker couldn't finish reading the file, e.g. a cloud or Telegram location. 
+The solution to this error is to move the APK to your downloads folder on the device and pick it from there.
+
+I will add this info as a troubleshooting section to the main repo's readme in case anyone else runs into errors.
