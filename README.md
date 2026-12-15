@@ -75,7 +75,7 @@ That line can be very helpful in diagnosing your error, so read it and see if it
 - The solution here would be to use the original file that I built the patcher for. It's always a possibility that Wicked may update their apk and break compatibility with this patcher, and it may still be labelled 7.10.4 since thats the version of the game that they ported, not the version of the port. If that ever happens, I will have to rebuild the patcher with for newer versions, but I can't promise I will do that, since I already have the patched version I want for myself, and i just figured some others might enjoy it too, thats why I made this repo. I am not necessarily making this into a project where I keep up with Wicked's releases, and it would be cool if wicked just incorporated my code into their next release if there is going to be a next release. By the way, when did wicked release said version? If it is more recent than the date of my release, this could be a culprit. I could possibly look into making the patcher more adaptable to future releases but I am not sure how far I would be able to go with that, since things can change on Wicked's release that I have no control over. Feel free to send Wicked my project and ask them to incorporate if not all, some of my code, such as the PC save file migration code, since who wouldn't want that, its open source and free, they have my permission if they want. 
 
 4. "already patched" 
-- This one means that you picked an Android Sky APK instead of a unpatched wicked apkl.
+- This one means that you picked an Android Sky APK instead of a unpatched wicked apk.
 - The solution to this error is to pick the original.
 
 5. "EOFException". "IOException" 
