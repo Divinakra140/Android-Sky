@@ -5,7 +5,7 @@
 
 **Important Update**
 
-Wicked has since updated their app to version 7.16.3 and included these changes, so its no longer needed to patch the game using this tool, this tool was made for an older version of the app (v.7.10.4) and my hope was for Wicked to find this repo and use the code in their project, so mission accomplished. 
+Wicked has since updated their app to version 7.16.3 and included these changes, so its no longer needed to patch the game using this tool, this tool was made for an older version of the app (v.7.10.4) and my hope was for Wicked to find this project and build it into the app, so mission accomplished.
 
 
 **Description and Instructions:**
