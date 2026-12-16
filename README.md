@@ -60,6 +60,9 @@ Wicked has since updated their app to version 7.16.3 and included these changes,
 
 - In the Files app of your device, scroll down from documents, downloads, ect.. down where your apps have their own folders and you will find the game's name with the small red icon, just click there and then click the folder "Import Saves" and copy and paste the save files you want to import in there. What you drag in should be an mf_save.hg and a save.hg. Android Sky will put it in the next available save slot in your app and number/encode it correctly, so you don't have to worry about slot management or naming/numbering/encoding the save files you import.
 
+- Try importing 
+[Loadsec Unlock Everything Save File Download](https://www.nexusmods.com/nomanssky/mods/2306) for an experience of the game where everything is unlocked. 
+
 # **Troubleshooting**
 
 Someone had an error message when running the patcher, so I am copy pasting my response to them here which covers some common errors and how to resolve them on your own as well as the limitations of Android Sky: 
@@ -86,5 +89,3 @@ That line can be very helpful in diagnosing your error, so read it and see if it
 5. "EOFException". "IOException" 
 - This one means that the file picker couldn't finish reading the file, e.g. a cloud or Telegram location. 
 - The solution to this error is to move the APK to your downloads folder on the device and pick it from there.
-
-[Loadsec Unlock Everything Save File Download](https://www.nexusmods.com/nomanssky/mods/2306)
