@@ -86,3 +86,5 @@ That line can be very helpful in diagnosing your error, so read it and see if it
 5. "EOFException". "IOException" 
 - This one means that the file picker couldn't finish reading the file, e.g. a cloud or Telegram location. 
 - The solution to this error is to move the APK to your downloads folder on the device and pick it from there.
+
+[Loadsec Unlock Everything Save File Download](https://www.nexusmods.com/nomanssky/mods/2306)
