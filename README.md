@@ -5,7 +5,7 @@
 
 **Important Update**
 
-Wicked has since updated their app to version 7.16.3 and included these changes, so its no longer needed to patch the game using this tool, this tool was made for an older version of the app (v.7.10.4) and my hope was for Wicked to find this project and build it into the app, so mission accomplished.
+Wicked has since updated their app to version 7.16.3 and included these changes, so its no longer needed to patch the game using this tool, this tool was made for an older version of the app (v.7.10.4) and my hope was for Wicked to find this project and build it into the app, so mission accomplished. This patcher is now obsolete aside from the vertical line fix during pulse driving (L1 + R1) that artifact still remains in the 7.16.3 wicked release, but its really not that bad of a glitch. I may release a patcher that only fixes that glitch but leaves the rest alone. As a reminder i just fixed it by turning off the shader: 3eb4b226c361357e. 
 
 
 **Description and Instructions:**
